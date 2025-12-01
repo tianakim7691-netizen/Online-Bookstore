@@ -1,0 +1,12 @@
+1. What is nonrepudiation in the context of digital systems?
+Nonrepudiation means a person cannot deny what they did in a digital system. 
+It proves who did an action and when it happened, so they cannot say “It wasn’t me.”
+
+2. Why is it important for applications like online bookstores?
+Online bookstores need nonrepudiation to avoid problems. When someone buys a book, 
+the system must show clear records. This stops customers from denying a purchase and
+protects the store from disputes. It keeps the service safe and trustworthy.
+
+3. What other tools/technologies besides logging can help achieve nonrepudiation?
+Useful tools include digital signatures, audit trails, blockchain, hashing, 
+encryption, and two-factor authentication. These tools make actions harder to change or deny.

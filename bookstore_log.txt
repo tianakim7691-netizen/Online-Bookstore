@@ -1,0 +1,5 @@
+[2025-11-27 18:42:10] IP: 203.12.55.18 | UA: Mozilla/5.0 | Added book: "River Moon" (Romance, 18.99)
+[2025-11-27 19:26:47] IP: 127.0.0.1 | UA: PostmanRuntime/7.49.1 | Added book: "dd" (dd, 12)
+[2025-11-27 19:27:00] IP: 127.0.0.1 | UA: PostmanRuntime/7.49.1 | Added book: "herry" (aa, 15)
+[2025-12-01 13:58:05] IP: 127.0.0.1 | UA: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 | Added book: "Web development" (php, 50)
+[2025-12-01 13:59:17] IP: 127.0.0.1 | UA: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 | Added book: "Web development" (php, 50)
